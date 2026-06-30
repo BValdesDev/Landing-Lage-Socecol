@@ -63,7 +63,7 @@ export default function HistoriaPage() {
             {historia.paragraphs.map((paragraph, index) => (
               <p
                 key={index}
-                className={`text-lg leading-relaxed text-socecol-moss ${
+                className={`text-justify hyphens-auto text-lg leading-relaxed text-socecol-moss ${
                   index === 0
                     ? "first-letter:float-left first-letter:mr-3 first-letter:font-serif first-letter:text-5xl first-letter:font-semibold first-letter:text-socecol-forest"
                     : ""

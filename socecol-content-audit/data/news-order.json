@@ -1,0 +1,1912 @@
+{
+  "generated_at": "2026-06-30T17:33:36.249Z",
+  "source": "https://www.socecol.cl/category/informacion/",
+  "total": 381,
+  "slugs": [
+    {
+      "slug": "comunicado-de-la-sociedad-de-ecologia-de-chile",
+      "order": 0,
+      "page": 1
+    },
+    {
+      "slug": "ricardo-rozzi-en-ee-uu-no-podemos-usar-el-termino-cambio-climatico-nos-estan-censurando",
+      "order": 1,
+      "page": 1
+    },
+    {
+      "slug": "i-reunion-trinacional-de-ecologia",
+      "order": 2,
+      "page": 1
+    },
+    {
+      "slug": "reglamento-que-regula-la-clasificacion-de-ecosistemas-segun-estado-de-conservacion-y-la-elaboracion-de-los-planes-de-manejo-para-la-conservacion-de-ecosistemas-amenazados",
+      "order": 3,
+      "page": 1
+    },
+    {
+      "slug": "minuta-posicion-de-socecol-sobre-el-proyecto-de-ley-sernafor-y-su-impacto-en-la-conservacion-de-la-biodiversidad",
+      "order": 4,
+      "page": 2
+    },
+    {
+      "slug": "ver-video-webinar-aportes-privados-a-la-conservacion-de-los-ecosistemas-de-la-zona-central-de-chile",
+      "order": 5,
+      "page": 2
+    },
+    {
+      "slug": "webinar-aportes-privados-a-la-conservacion-de-los-ecosistemas-de-la-zona-central-de-chile",
+      "order": 6,
+      "page": 2
+    },
+    {
+      "slug": "reunion-anual-2024-circular-n1",
+      "order": 7,
+      "page": 2
+    },
+    {
+      "slug": "xxix-reunion-anual-2023",
+      "order": 8,
+      "page": 3
+    },
+    {
+      "slug": "entrevista-a-leonel-sierralta",
+      "order": 9,
+      "page": 3
+    },
+    {
+      "slug": "la-promesa-silenciosa-de-los-bosques-submarinos",
+      "order": 10,
+      "page": 3
+    },
+    {
+      "slug": "2do-simposio-de-jovenes-cientificos-profesor-dr-humberto-maturana-romesin",
+      "order": 11,
+      "page": 3
+    },
+    {
+      "slug": "la-mayor-parte-de-la-comunidad-cientifica-no-es-consciente-de-la-disparidad-de-genero-en-la-investigacion",
+      "order": 12,
+      "page": 4
+    },
+    {
+      "slug": "declaracion-publica-rechazo-acuicultura-aps",
+      "order": 13,
+      "page": 4
+    },
+    {
+      "slug": "chile-cuenta-con-su-primer-plan-nacional-de-restauracion-contribuira-a-enfrentar-las-crisis-de-biodiversidad-y-cambio-climatico",
+      "order": 14,
+      "page": 4
+    },
+    {
+      "slug": "panel-de-expertos-de-la-onu-inicia-reunion-para-anunciar-nuevas-evidencias-sobre-el-cambio-climatico",
+      "order": 15,
+      "page": 4
+    },
+    {
+      "slug": "estudio-revela-que-bosques-nativos-chilotes-son-importantes-reservorios-de-la-lluvia-de-verano",
+      "order": 16,
+      "page": 5
+    },
+    {
+      "slug": "a-la-defensa-de-los-insectos-6-acciones-ciudadanas-para-ayudar-a-los-animales-mas-biodiversos-del-planeta",
+      "order": 17,
+      "page": 5
+    },
+    {
+      "slug": "la-variedad-de-vecinos-favorece-la-supervivencia-en-las-comunidades-vegetales",
+      "order": 18,
+      "page": 5
+    },
+    {
+      "slug": "aplicacion-chilena-ayuda-a-saber-cual-arbol-conviene-plantar-en-el-jardin",
+      "order": 19,
+      "page": 5
+    },
+    {
+      "slug": "el-mascotismo-que-es-y-como-afecta-a-la-fauna-silvestre-esto-dicen-tres-especialistas",
+      "order": 20,
+      "page": 6
+    },
+    {
+      "slug": "despues-de-cinco-anos-impactos-de-megaincendios-siguen-latentes-en-la-zona-centro-sur-de-chile",
+      "order": 21,
+      "page": 6
+    },
+    {
+      "slug": "ciencia-y-medio-ambiente-conoce-a-los-futuros-ministros-y-subsecretarios-del-primer-gabinete-de-gabriel-boric",
+      "order": 22,
+      "page": 6
+    },
+    {
+      "slug": "mas-de-9-000-especies-de-arboles-quedan-por-descubrirse-en-la-tierra",
+      "order": 23,
+      "page": 6
+    },
+    {
+      "slug": "biogenoma-de-la-tierra-la-biblioteca-digital-de-secuencias-de-adn-mas-grande-del-mundo-arranca-con-un-gran-impulso",
+      "order": 24,
+      "page": 7
+    },
+    {
+      "slug": "medio-ambiente-y-nueva-constitucion-cuales-son-las-iniciativas-populares-de-norma-mas-votadas-por-la-ciudadania",
+      "order": 25,
+      "page": 7
+    },
+    {
+      "slug": "la-humanidad-ha-sobrepasado-el-limite-planetario-de-plasticos-y-otros-contaminantes-ambientales",
+      "order": 26,
+      "page": 7
+    },
+    {
+      "slug": "la-accion-humana-altera-el-equilibrio-de-nitrogeno-y-fosforo-elementos-esenciales-para-la-vida",
+      "order": 27,
+      "page": 7
+    },
+    {
+      "slug": "futuro-ministro-de-ciencia-que-la-ciencia-no-sea-un-adorno-ni-un-lujo",
+      "order": 28,
+      "page": 8
+    },
+    {
+      "slug": "la-climatologa-maisa-rojas-asumira-como-ministra-del-medio-ambiente",
+      "order": 29,
+      "page": 8
+    },
+    {
+      "slug": "estudio-alerta-que-el-2021-fue-el-peor-ano-para-los-oceanos-por-tercer-ano-consecutivo-registraron-calidas-temperaturas",
+      "order": 30,
+      "page": 8
+    },
+    {
+      "slug": "huella-de-carbono-en-la-araucania-sera-la-primera-region-de-chile-en-potenciar-acciones-contra-la-emergencia-climatica",
+      "order": 31,
+      "page": 8
+    },
+    {
+      "slug": "senales-del-golpe-de-pinochet-en-los-anillos-de-los-arboles-chilenos-un-estudio-vincula-los-metales-pesados-en-los-anillos-de-los-arboles-con-la-calidad-del-aire",
+      "order": 32,
+      "page": 9
+    },
+    {
+      "slug": "como-los-investigadores-pueden-ayudar-a-combatir-el-cambio-climatico-en-2022-y-mas-alla",
+      "order": 33,
+      "page": 9
+    },
+    {
+      "slug": "determinan-los-mecanismos-que-producen-la-menopausia-en-plantas",
+      "order": 34,
+      "page": 9
+    },
+    {
+      "slug": "parcelaciones-de-terreno-un-fenomeno-al-alza-que-amenaza-los-ecosistemas-rurales-del-sur-de-chile",
+      "order": 35,
+      "page": 9
+    },
+    {
+      "slug": "espacio-y-tiempo-como-entender-mejor-los-procesos-biologicos-en-el-mundo-vegetal",
+      "order": 36,
+      "page": 10
+    },
+    {
+      "slug": "bosques-del-sur-de-chile-y-sus-suelos-campeones-mundiales-para-almacenar-carbono-y-combatir-el-cambio-climatico",
+      "order": 37,
+      "page": 10
+    },
+    {
+      "slug": "las-prioridades-ambientales-del-proximo-gobierno-segun-greenpeace",
+      "order": 38,
+      "page": 10
+    },
+    {
+      "slug": "muere-el-naturalista-edward-o-wilson-el-senor-de-las-hormigas-a-los-92-anos",
+      "order": 39,
+      "page": 10
+    },
+    {
+      "slug": "araucarias-amenazadas-por-el-estres-hidrico-y-el-cambio-climatico",
+      "order": 40,
+      "page": 11
+    },
+    {
+      "slug": "poblacion-de-libelulas-en-el-mundo-esta-disminuyendo-a-medida-que-los-humedales-desaparecen",
+      "order": 41,
+      "page": 11
+    },
+    {
+      "slug": "las-deudas-ambientales-de-chile-en-2021-polemicos-proyectos-la-urgencia-de-una-transicion-energetica-y-el-drama-de-la-sequia",
+      "order": 42,
+      "page": 11
+    },
+    {
+      "slug": "sociedades-cientificas-piden-que-la-agenda-politica-aborde-decididamente-la-crisis-climatica-y-ambiental",
+      "order": 43,
+      "page": 11
+    },
+    {
+      "slug": "por-el-derecho-a-la-ciencia-cristina-dorador-ingresa-propuesta-de-norma-constitucional-que-garantiza-la-toma-de-decision-en-base-a-evidencia-cientifica",
+      "order": 44,
+      "page": 12
+    },
+    {
+      "slug": "lagos-andinos-de-chile-pierden-hasta-un-cuarto-de-sus-aguas-por-megasequia",
+      "order": 45,
+      "page": 12
+    },
+    {
+      "slug": "por-razones-climaticas-nova-austral-anuncio-cierre-de-centro-de-cultivo-en-magallanes",
+      "order": 46,
+      "page": 12
+    },
+    {
+      "slug": "la-importancia-de-mantener-a-la-antartica-a-salvo-de-las-especies-foraneas",
+      "order": 47,
+      "page": 12
+    },
+    {
+      "slug": "sociedades-de-ecologia-botanica-y-biologia-llaman-al-proximo-gobierno-a-priorizar-atencion-de-la-crisis-climatica-y-ambiental",
+      "order": 48,
+      "page": 13
+    },
+    {
+      "slug": "sernatur-apunta-al-turismo-sustentable-codigo-qr-verificara-si-el-servicio-cumple-con-el-compromiso",
+      "order": 49,
+      "page": 13
+    },
+    {
+      "slug": "declaracion-publica-la-agenda-politica-debe-abordar-decididamente-la-crisis-climatica-y-ambiental",
+      "order": 50,
+      "page": 13
+    },
+    {
+      "slug": "los-arboles-de-alemania-estan-muriendo-se-ha-desatado-un-feroz-debate-sobre-como-responder",
+      "order": 51,
+      "page": 13
+    },
+    {
+      "slug": "comunicado-socecol",
+      "order": 52,
+      "page": 14
+    },
+    {
+      "slug": "obtienen-sustancias-que-mejoran-la-produccion-de-los-cultivos-de-forma-natural",
+      "order": 53,
+      "page": 14
+    },
+    {
+      "slug": "crean-en-el-pais-el-primer-fondo-de-agua-para-combatir-la-sequia-en-la-region-metropolitana",
+      "order": 54,
+      "page": 14
+    },
+    {
+      "slug": "taller-analiza-alcances-de-la-creacion-de-comite-de-capital-natural-en-chile",
+      "order": 55,
+      "page": 14
+    },
+    {
+      "slug": "estos-son-los-cambios-en-nuestro-estilo-de-vida-que-si-importan-frente-a-la-crisis-climatica",
+      "order": 56,
+      "page": 15
+    },
+    {
+      "slug": "servicio-de-biodiversidad-avanza-en-su-tramite-legislativo-en-la-comision-de-agricultura-de-la-camara-de-diputados",
+      "order": 57,
+      "page": 15
+    },
+    {
+      "slug": "el-pacto-de-glasgow-deja-una-sensacion-agridulce-entre-los-cientificos",
+      "order": 58,
+      "page": 15
+    },
+    {
+      "slug": "dejalo-bajo-tierra-cientificos-y-ong-piden-el-fin-de-la-industria-del-carbon-en-chile",
+      "order": 59,
+      "page": 15
+    },
+    {
+      "slug": "investigador-juan-cancino-recibe-el-galardon-premio-municipal-de-ciencias-2021",
+      "order": 60,
+      "page": 16
+    },
+    {
+      "slug": "descubren-que-arboles-muertos-dan-vida-a-los-bosques",
+      "order": 61,
+      "page": 16
+    },
+    {
+      "slug": "estudio-sostiene-necesidad-de-aumentar-areas-de-proteccion-de-los-ecosistemas-acuaticos",
+      "order": 62,
+      "page": 16
+    },
+    {
+      "slug": "las-promesas-climaticas-de-los-paises-podran-realmente-limitar-el-calentamiento-por-debajo-de-2-oc",
+      "order": 63,
+      "page": 16
+    },
+    {
+      "slug": "magallanes-se-posiciona-como-el-polo-cientifico-mas-austral-del-planeta-nuevo-centro-subanartico-que-integrara-las-ciencias-ambientales-el-arte-y-la-etica",
+      "order": 64,
+      "page": 17
+    },
+    {
+      "slug": "el-milagroso-regreso-de-las-aves-al-unico-santuario-de-la-region-metropolitana",
+      "order": 65,
+      "page": 17
+    },
+    {
+      "slug": "los-principales-cientificos-del-clima-se-muestran-escepticos-ante-las-labores-de-las-naciones-para-frenar-el-cambio-climatico",
+      "order": 66,
+      "page": 17
+    },
+    {
+      "slug": "coquimbo-y-atacama-firman-convenio-para-proteger-el-archipielago-de-humboldt",
+      "order": 67,
+      "page": 17
+    },
+    {
+      "slug": "las-propuestas-medioambientales-de-los-candidatos-presidenciales-en-chile",
+      "order": 68,
+      "page": 18
+    },
+    {
+      "slug": "cada-vez-mas-lejos-de-los-objetivos-climaticos-niveles-de-co2-en-atmosfera-alcanzaron-maximo-historico",
+      "order": 69,
+      "page": 18
+    },
+    {
+      "slug": "las-emisiones-del-g20-aumentan-tras-la-pandemia",
+      "order": 70,
+      "page": 18
+    },
+    {
+      "slug": "mas-paises-se-unen-al-compromiso-mundial-de-reducir-las-emisiones-de-metano",
+      "order": 71,
+      "page": 18
+    },
+    {
+      "slug": "la-cop15-finalizo-con-la-necesidad-de-establecer-medidas-para-detener-la-perdida-de-biodiversidad",
+      "order": 72,
+      "page": 19
+    },
+    {
+      "slug": "lanzan-plataforma-digital-que-entrega-asistencia-legal-gratuita-en-materia-ambiental",
+      "order": 73,
+      "page": 19
+    },
+    {
+      "slug": "chile-cientificos-piden-que-la-industria-forestal-pase-por-una-evaluacion-de-impacto-ambiental-entrevista",
+      "order": 74,
+      "page": 19
+    },
+    {
+      "slug": "ganadores-del-nobel-de-quimica-2021-son-premiados-por-ayudar-a-que-la-quimica-sea-mas-ecologica",
+      "order": 75,
+      "page": 19
+    },
+    {
+      "slug": "la-oms-llama-a-la-accion-climatica-para-una-recuperacion-duradera-tras-la-covid-19",
+      "order": 76,
+      "page": 20
+    },
+    {
+      "slug": "cambio-climatico-virus-desconocidos-del-artico-y-desechos-nucleares",
+      "order": 77,
+      "page": 20
+    },
+    {
+      "slug": "cientificos-llaman-a-conservar-corredores-de-vegetacion-nativa-en-vinedos-de-chile-central",
+      "order": 78,
+      "page": 20
+    },
+    {
+      "slug": "llaman-a-incluir-las-plantaciones-forestales-en-el-sistema-de-evaluacion-de-impacto-ambiental",
+      "order": 79,
+      "page": 20
+    },
+    {
+      "slug": "chile-tendra-su-primera-planta-de-hidrogeno-verde-para-2022",
+      "order": 80,
+      "page": 21
+    },
+    {
+      "slug": "la-desaparicion-del-hielo-en-el-artico-amenaza-las-poblaciones-de-aves-marinas",
+      "order": 81,
+      "page": 21
+    },
+    {
+      "slug": "necesitamos-una-administracion-de-la-biosfera-que-proteja-los-sumideros-de-carbono-y-fomente-la-resiliencia",
+      "order": 82,
+      "page": 21
+    },
+    {
+      "slug": "limpieza-del-tinderbox-a-medida-que-el-clima-se-calienta-un-gran-experimento-forestal-tiene-como-objetivo-reducir-el-riesgo-de-incendios-forestales-y-encontrar-un-terreno-comun-entre-los-madereros-y",
+      "order": 83,
+      "page": 21
+    },
+    {
+      "slug": "preocupante-analisis-ningun-pais-del-g20-cumple-con-el-acuerdo-de-paris-sobre-el-clima",
+      "order": 84,
+      "page": 22
+    },
+    {
+      "slug": "el-agujero-de-la-capa-de-ozono-vuelve-a-ser-mas-grande-que-la-antartida",
+      "order": 85,
+      "page": 22
+    },
+    {
+      "slug": "innovadora-tecnica-con-impresion-3d-podria-ayudar-a-salvar-los-corales-de-hong-kong",
+      "order": 86,
+      "page": 22
+    },
+    {
+      "slug": "conferencia-fundamental-para-el-cambio-climatico-podria-ser-pospuesta-por-contingencias-covid",
+      "order": 87,
+      "page": 22
+    },
+    {
+      "slug": "como-una-mancha-caliente-cerca-de-nueva-zelanda-esta-contribuyendo-a-la-megasequia-en-chile-y-argentina",
+      "order": 88,
+      "page": 23
+    },
+    {
+      "slug": "la-gestion-de-los-ecosistemas-en-el-marco-del-cambio-climatico-requiere-enfoques-adaptativos-y-traslativos",
+      "order": 89,
+      "page": 23
+    },
+    {
+      "slug": "el-costo-del-cambio-climatico-es-37-superior-al-estimado-segun-informe-economico",
+      "order": 90,
+      "page": 23
+    },
+    {
+      "slug": "descubren-nuevas-sustancias-derivadas-de-los-pesticidas-con-efectos-nocivos-para-el-medioambiente",
+      "order": 91,
+      "page": 23
+    },
+    {
+      "slug": "no-solo-para-los-humanos-los-cientificos-recurren-a-las-vacunas-para-salvar-especies-en-peligro-de-extincion",
+      "order": 92,
+      "page": 24
+    },
+    {
+      "slug": "startup-de-singapur-utiliza-insectos-para-convertir-el-desperdicio-de-alimentos-en-un-tesoro",
+      "order": 93,
+      "page": 24
+    },
+    {
+      "slug": "rechazado-tramitado-aprobado-que-esta-en-juego-con-dominga",
+      "order": 94,
+      "page": 24
+    },
+    {
+      "slug": "valdivia-y-la-busqueda-de-la-sustentabilidad-desde-taxis-solares-hasta-ia-para-monitorear-el-bosque",
+      "order": 95,
+      "page": 24
+    },
+    {
+      "slug": "la-cruzada-por-salvar-el-silencio-el-sonido-mas-amenazado-del-mundo",
+      "order": 96,
+      "page": 25
+    },
+    {
+      "slug": "reunion-anual-2021",
+      "order": 97,
+      "page": 25
+    },
+    {
+      "slug": "experta-apoya-ingreso-de-plantaciones-forestales-al-seia-la-evaluacion-ambiental-es-urgente-para-corregir-aspectos-en-que-la-legislacion-sectorial-ha-sido-deficiente",
+      "order": 98,
+      "page": 25
+    },
+    {
+      "slug": "niveles-de-exposicion-de-la-poblacion-a-los-plaguicidas-en-chile-superan-los-indices-internacionales",
+      "order": 99,
+      "page": 25
+    },
+    {
+      "slug": "the-lancet-el-calor-extremo-es-un-problema-de-salud-claro-y-creciente-en-las-ciudades",
+      "order": 100,
+      "page": 26
+    },
+    {
+      "slug": "cientificos-advierten-que-el-hidrogeno-azul-es-danino-para-el-medio-ambiente",
+      "order": 101,
+      "page": 26
+    },
+    {
+      "slug": "cientificos-chilenos-publican-libro-sobre-invasiones-biologicas-en-prestigiosa-editorial-de-eeuu",
+      "order": 102,
+      "page": 26
+    },
+    {
+      "slug": "consejo-ecologico-de-los-angeles-tilda-de-industria-invasiva-proyectos-de-generacion-energetica",
+      "order": 103,
+      "page": 26
+    },
+    {
+      "slug": "biologa-y-aprobacion-de-dominga-es-una-burla-al-conocimiento-cientifico",
+      "order": 104,
+      "page": 27
+    },
+    {
+      "slug": "ue-destaca-acciones-que-ha-impulsado-en-chile-frente-al-informe-del-ipcc-sobre-el-cambio-climatico",
+      "order": 105,
+      "page": 27
+    },
+    {
+      "slug": "comision-de-medio-ambiente-del-senado-continuara-esta-semana-discusion-de-ley-de-proteccion-de-glaciares",
+      "order": 106,
+      "page": 27
+    },
+    {
+      "slug": "la-crisis-climatica-afecta-a-todas-las-regiones-del-planeta-y-se-intensifica-por-la-actividad-humana",
+      "order": 107,
+      "page": 27
+    },
+    {
+      "slug": "analisis-de-90-estudios-muestra-los-devastadores-efectos-de-los-cocteles-de-pesticidas-para-las-abejas",
+      "order": 108,
+      "page": 28
+    },
+    {
+      "slug": "lo-que-los-animales-ven-en-las-estrellas-y-lo-que-pueden-perder",
+      "order": 109,
+      "page": 28
+    },
+    {
+      "slug": "declaracion-publica-llamado-urgente-a-suspender-el-uso-de-especies-exoticas-para-la-forestacion-dirigida-a-la-captura-de-carbono-en-la-patagonia-chilena",
+      "order": 110,
+      "page": 28
+    },
+    {
+      "slug": "la-salud-del-planeta-empeora-y-aumentan-los-desastres-climaticos-desde-2019",
+      "order": 111,
+      "page": 28
+    },
+    {
+      "slug": "nueva-alerta-aumento-de-las-emisiones-de-carbono-elevara-la-mortalidad",
+      "order": 112,
+      "page": 29
+    },
+    {
+      "slug": "el-planeta-entro-en-un-sobregiro-ecologico-y-greenpeace-junto-a-fortnite-se-unen-para-afrontarlo",
+      "order": 113,
+      "page": 29
+    },
+    {
+      "slug": "los-microplasticos-llegan-a-la-dieta-de-los-pinguinos-antarticos",
+      "order": 114,
+      "page": 29
+    },
+    {
+      "slug": "las-bacterias-superresistentes-de-las-plantas-depuradoras-amenazan-la-salud-global",
+      "order": 115,
+      "page": 29
+    },
+    {
+      "slug": "comision-de-medioambiente-aprobo-proyecto-que-elimina-uso-de-plasticos-palomas-y-carteles-en-campanas-politicas-ahora-sera-votado-en-la-sala-de-la-camara",
+      "order": 116,
+      "page": 30
+    },
+    {
+      "slug": "25-grandes-ciudades-del-mundo-son-las-responsables-del-52-de-las-emisiones-de-co2-del-mundo",
+      "order": 117,
+      "page": 30
+    },
+    {
+      "slug": "ignicion-combustible-sequia-y-tiempo-apropiado-los-ingredientes-de-los-grandes-incendios-forestales",
+      "order": 118,
+      "page": 30
+    },
+    {
+      "slug": "desde-chile-hasta-marruecos-la-captura-de-niebla-y-su-potencial-frente-a-la-crisis-hidrica",
+      "order": 119,
+      "page": 30
+    },
+    {
+      "slug": "resuelto-el-misterio-de-la-curiosa-forma-de-la-coliflor-romanesco",
+      "order": 120,
+      "page": 31
+    },
+    {
+      "slug": "nuevo-algoritmo-para-prevenir-incendios-forestales",
+      "order": 121,
+      "page": 31
+    },
+    {
+      "slug": "una-cientifica-dos-abogados-y-sus-propositos-para-un-chile-en-igualdad",
+      "order": 122,
+      "page": 31
+    },
+    {
+      "slug": "descubren-un-microbio-estomacal-presente-en-las-vacas-que-puede-descomponer-el-plastico",
+      "order": 123,
+      "page": 31
+    },
+    {
+      "slug": "informe-de-la-onu-revelo-que-el-25-de-la-poblacion-mundial-no-tiene-acceso-a-agua-potable",
+      "order": 124,
+      "page": 32
+    },
+    {
+      "slug": "estaban-destinados-a-ahogarse-como-los-cientificos-encontraron-un-nuevo-hogar-en-una-isla-para-estas-aves-marinas",
+      "order": 125,
+      "page": 32
+    },
+    {
+      "slug": "como-se-mantienen-libres-de-cancer-las-langostas",
+      "order": 126,
+      "page": 32
+    },
+    {
+      "slug": "madres-mangostas-ayudan-a-crear-una-sociedad-mas-justa-al-no-poder-reconocer-cuales-son-sus-crias",
+      "order": 127,
+      "page": 32
+    },
+    {
+      "slug": "hormiga-zombie-descubren-un-nuevo-hongo-parasito-preservado-en-un-antiguo-ambar",
+      "order": 128,
+      "page": 33
+    },
+    {
+      "slug": "el-hongo-combate-los-acaros-que-danan-a-las-abejas-meliferas-una-nueva-cepa-de-hongos-podria-proporcionar-un-metodo-libre-de-quimicos-para-ayudar-a-las-abejas-meliferas",
+      "order": 129,
+      "page": 33
+    },
+    {
+      "slug": "los-microbios-del-oceano-juegan-un-importante-papel-en-la-moderacion-de-la-temperatura-de-la-tierra",
+      "order": 130,
+      "page": 33
+    },
+    {
+      "slug": "alarmante-estudio-la-cantidad-de-calor-que-atrapa-la-tierra-se-ha-duplicado-en-solo-15-anos",
+      "order": 131,
+      "page": 33
+    },
+    {
+      "slug": "reino-unido-parlamentarios-discuten-proyecto-de-ley-que-reconoceria-la-conciencia-de-los-pulpos-para-protegerlos",
+      "order": 132,
+      "page": 34
+    },
+    {
+      "slug": "ciclo-de-seminarios-zoonosis-poniendo-la-pelota-contra-el-piso",
+      "order": 133,
+      "page": 34
+    },
+    {
+      "slug": "testimonios-de-los-socios-socecol-sobre-el-legado-del-prof-humberto-maturana",
+      "order": 134,
+      "page": 34
+    },
+    {
+      "slug": "una-nueva-mirada-al-rol-de-las-cuencas-en-el-proceso-de-crisis-hidrica-en-chile",
+      "order": 135,
+      "page": 34
+    },
+    {
+      "slug": "estudio-revela-que-el-cambio-climatico-favorece-la-expansion-de-la-vinchuca-por-chile",
+      "order": 136,
+      "page": 35
+    },
+    {
+      "slug": "ciclo-de-seminarios-una-mirada-ecologica-para-nuestra-constitucion",
+      "order": 137,
+      "page": 35
+    },
+    {
+      "slug": "pesca-ilegal-de-algas-que-dice-al-respecto-el-academico-alejandro-perez-matus",
+      "order": 138,
+      "page": 35
+    },
+    {
+      "slug": "cientificos-y-pescadores-debaten-sobre-la-proteccion-del-mar-en-chiloe",
+      "order": 139,
+      "page": 35
+    },
+    {
+      "slug": "guia-presenta-25-especies-de-chinitas-de-la-zona-centro-sur-de-chile",
+      "order": 140,
+      "page": 36
+    },
+    {
+      "slug": "ecologo-chileno-recibe-destacado-premio-internacional",
+      "order": 141,
+      "page": 36
+    },
+    {
+      "slug": "juan-armesto-seleccionado-para-recibir-el-premio-robert-h-whittaker-al-ecologo-distinguido",
+      "order": 142,
+      "page": 36
+    },
+    {
+      "slug": "webinar-ciencia-constitucion",
+      "order": 143,
+      "page": 36
+    },
+    {
+      "slug": "descubren-poblacion-desconocida-de-monito-del-monte-en-la-region-del-maule",
+      "order": 144,
+      "page": 37
+    },
+    {
+      "slug": "nuevo-libro-explora-la-ecologia-de-las-especies-y-ecosistemas-de-chile",
+      "order": 145,
+      "page": 37
+    },
+    {
+      "slug": "flor-del-corral-de-piedra-una-nueva-especie-de-planta-descubierta-en-la-region-del-nuble",
+      "order": 146,
+      "page": 37
+    },
+    {
+      "slug": "juan-armesto-ecologo-y-presidente-de-la-fundacion-senda-darwin-fue-elegido-miembro-correspondiente-de-la-academia-chilena-de-ciencias",
+      "order": 147,
+      "page": 37
+    },
+    {
+      "slug": "cooperacion-entre-plantas-ayuda-a-la-sobrevivencia-en-nuestra-cordillera",
+      "order": 148,
+      "page": 38
+    },
+    {
+      "slug": "la-emergencia-de-enfermedades-en-la-fauna-silvestre-el-sintoma-de-un-planeta-enfermo",
+      "order": 149,
+      "page": 38
+    },
+    {
+      "slug": "la-socecol-les-desea-un-maravilloso-ano-nuevo-2021",
+      "order": 150,
+      "page": 38
+    },
+    {
+      "slug": "el-desafio-de-chile-obtener-litio-sin-destruir-los-salares-de-atacama",
+      "order": 151,
+      "page": 38
+    },
+    {
+      "slug": "cientificos-de-chile-alertan-sobre-los-efectos-causados-por-las-defensas-costeras-para-los-macroinvertebrados",
+      "order": 152,
+      "page": 39
+    },
+    {
+      "slug": "investigacion-determino-que-incendios-forestales-en-bosques-surenos-generan-danos-que-pueden-durar-mas-de-cinco-decadas",
+      "order": 153,
+      "page": 39
+    },
+    {
+      "slug": "biodecimas-ecologo-revisa-la-biodiversidad-de-chile-con-relatos-en-decimas",
+      "order": 154,
+      "page": 39
+    },
+    {
+      "slug": "doctor-en-ecologia-cristian-frene-y-recorte-en-presupuesto-de-ciencias-2021-chile-transita-en-sentido-opuesto-al-desarrollo",
+      "order": 155,
+      "page": 39
+    },
+    {
+      "slug": "nueva-red-de-monitoreo-de-gases-de-efecto-invernadero-sera-implementada-en-tres-regiones-de-chile",
+      "order": 156,
+      "page": 40
+    },
+    {
+      "slug": "ante-polemica-por-venta-de-la-isla-guafo-cientificos-elaboran-propuesta-que-garantice-la-conservacion-de-la-diversidad-biocultural-en-una-nueva-constitucion",
+      "order": 157,
+      "page": 40
+    },
+    {
+      "slug": "francisco-bozinovic-recibio-el-premio-nacional-de-ciencias-naturales-2020-por-su-aporte-a-la-biologia-integrativa",
+      "order": 158,
+      "page": 40
+    },
+    {
+      "slug": "posibles-tormentas-de-fuego-amenazan-la-zona-central-de-chile",
+      "order": 159,
+      "page": 40
+    },
+    {
+      "slug": "con-foros-virtuales-buscan-proteger-patrimonio-natural-del-valle-de-elqui",
+      "order": 160,
+      "page": 41
+    },
+    {
+      "slug": "investigadores-atribuyen-a-cambio-climatico-la-reaparicion-de-la-malaria-y-el-colera-y-el-surgimiento-de-nuevos-males",
+      "order": 161,
+      "page": 41
+    },
+    {
+      "slug": "estudio-de-peces-en-arrecifes-rapa-nui-establece-juventud-y-particularidades-de-especies-endemicas",
+      "order": 162,
+      "page": 41
+    },
+    {
+      "slug": "cientifico-insta-a-incorporar-la-biodiversidad-al-debate-por-una-nueva-constitucion",
+      "order": 163,
+      "page": 41
+    },
+    {
+      "slug": "u-de-chile-organizo-debate-sobre-el-rol-del-estado-y-la-transparencia-de-datos-en-pandemia",
+      "order": 164,
+      "page": 42
+    },
+    {
+      "slug": "el-estallido-ambiental-de-nuestra-cordillera-central-la-otra-crisis-que-nos-afecta",
+      "order": 165,
+      "page": 42
+    },
+    {
+      "slug": "que-tienen-en-comun-las-especies-invasoras-y-el-covid-19",
+      "order": 166,
+      "page": 42
+    },
+    {
+      "slug": "cuales-son-los-desafios-pendientes-en-conservacion-marina",
+      "order": 167,
+      "page": 42
+    },
+    {
+      "slug": "chile-necesita-una-cuarentena-nacional-ya",
+      "order": 168,
+      "page": 43
+    },
+    {
+      "slug": "barbara-saavedra-la-conservacion-es-uno-de-los-mejores-antivirales",
+      "order": 169,
+      "page": 43
+    },
+    {
+      "slug": "la-zoonosis-virica-en-la-cronica-de-una-pesadilla-anunciada",
+      "order": 170,
+      "page": 43
+    },
+    {
+      "slug": "cuando-aterrizo-el-virus-en-chile-una-pregunta-que-debemos-dilucidar",
+      "order": 171,
+      "page": 43
+    },
+    {
+      "slug": "bosques-templados-chilenos-son-igual-de-ricos-en-diversidad-que-selvas-tropicales-revela-estudio",
+      "order": 172,
+      "page": 44
+    },
+    {
+      "slug": "covid-19-en-la-antartica-un-continente-hasta-ahora-libre-de-virus-pero-vulnerable",
+      "order": 173,
+      "page": 44
+    },
+    {
+      "slug": "ecologos-desarrollan-modelo-de-dispersion-del-covid-19-para-todas-las-comunas-de-santiago",
+      "order": 174,
+      "page": 44
+    },
+    {
+      "slug": "mantener-la-biodiversidad-es-clave-para-enfrentar-pandemias-emergentes",
+      "order": 175,
+      "page": 44
+    },
+    {
+      "slug": "por-un-nuevo-modelo-de-produccion-de-conocimiento-en-chile",
+      "order": 176,
+      "page": 45
+    },
+    {
+      "slug": "reunion-anual-conjunta-marzo-2020",
+      "order": 177,
+      "page": 45
+    },
+    {
+      "slug": "encuentran-gran-biodiversidad-de-especies-nativas-en-quebrada-del-valle-de-elqui",
+      "order": 178,
+      "page": 45
+    },
+    {
+      "slug": "el-misterio-de-chumaihuen",
+      "order": 179,
+      "page": 45
+    },
+    {
+      "slug": "estudios-geneticos-en-pinguinos-revelan-como-impacto-el-cambio-climatico-en-epocas-pasadas",
+      "order": 180,
+      "page": 46
+    },
+    {
+      "slug": "comunicado-programa-reunion-anual-conjunta-marzo-2020",
+      "order": 181,
+      "page": 46
+    },
+    {
+      "slug": "no-es-suficiente-informe-reconoce-que-chile-no-esta-cumpliendo-sus-metas-en-proteccion-de-la-biodiversidad",
+      "order": 182,
+      "page": 46
+    },
+    {
+      "slug": "declaracion-socecol-enero-2020",
+      "order": 183,
+      "page": 46
+    },
+    {
+      "slug": "conaf-advierte-chile-tiene-condiciones-similares-para-sufrir-una-catastrofe-como-la-australiana",
+      "order": 184,
+      "page": 47
+    },
+    {
+      "slug": "degu-el-extraordinario",
+      "order": 185,
+      "page": 47
+    },
+    {
+      "slug": "el-impacto-de-los-incendios-forestales-en-la-flora-y-fauna-nacional-podria-ser-irrecuperable",
+      "order": 186,
+      "page": 47
+    },
+    {
+      "slug": "comision-de-medio-ambiente-analiza-proyecto-que-crea-servicio-de-biodiversidad-y-areas-protegidas",
+      "order": 187,
+      "page": 47
+    },
+    {
+      "slug": "felices-fiestas-les-desea-la-socecol",
+      "order": 188,
+      "page": 48
+    },
+    {
+      "slug": "fabian-jaksic-la-conciencia-ambiental-que-hay-en-chile-es-increible",
+      "order": 189,
+      "page": 48
+    },
+    {
+      "slug": "preservar-flora-y-fauna-nativa-que-rodea-a-vinas-es-clave-para-combatir-el-cambio-climatico",
+      "order": 190,
+      "page": 48
+    },
+    {
+      "slug": "comunicado-n10-reunion-anual-conjunta-marzo-2020",
+      "order": 191,
+      "page": 48
+    },
+    {
+      "slug": "7-de-las-especies-invasoras-que-mas-dano-estan-causando-en-america-latina",
+      "order": 192,
+      "page": 49
+    },
+    {
+      "slug": "cancelacion-reunion-anual-conjunta-2019-hasta-marzo-11-12-y-13-2020",
+      "order": 193,
+      "page": 49
+    },
+    {
+      "slug": "actividades-de-reflexion-reunion-conjunta-valdivia-2019",
+      "order": 194,
+      "page": 49
+    },
+    {
+      "slug": "sociedad-de-ecologia-de-chile-pide-al-gobierno-tramitar-la-ley-de-cambio-climatico",
+      "order": 195,
+      "page": 49
+    },
+    {
+      "slug": "declaracion-socecol",
+      "order": 196,
+      "page": 50
+    },
+    {
+      "slug": "el-territorio-y-las-funciones-que-abordara-la-primera-seremi-de-ciencia-del-pais",
+      "order": 197,
+      "page": 50
+    },
+    {
+      "slug": "la-evidencia-cientifica-es-clave",
+      "order": 198,
+      "page": 50
+    },
+    {
+      "slug": "codigo-de-conducta-para-participantes-de-la-proxima-reunion-anual-conjunta",
+      "order": 199,
+      "page": 50
+    },
+    {
+      "slug": "comunicado-reunion-anual-conjunta-2019",
+      "order": 200,
+      "page": 51
+    },
+    {
+      "slug": "conferencias-reunion-anual-2019",
+      "order": 201,
+      "page": 51
+    },
+    {
+      "slug": "ii-reunion-red-chilena-de-polinizacion",
+      "order": 202,
+      "page": 51
+    },
+    {
+      "slug": "informacion-reunion-anual-conjunta-2019",
+      "order": 203,
+      "page": 51
+    },
+    {
+      "slug": "valdria-la-pena-la-aprobacion-del-sbap",
+      "order": 204,
+      "page": 52
+    },
+    {
+      "slug": "dr-anibal-pauchard-participara-del-informe-ipbes-sobre-especies-invasoras",
+      "order": 205,
+      "page": 52
+    },
+    {
+      "slug": "campana-por-un-servicio-de-biodiversidad-y-areas-protegidas-yoquierosbap",
+      "order": 206,
+      "page": 52
+    },
+    {
+      "slug": "reunion-anual-conjunta-2019",
+      "order": 207,
+      "page": 52
+    },
+    {
+      "slug": "ecologa-chilena-trabaja-junto-a-vinas-de-chile-en-la-busqueda-de-conservar-nuestra-biodiversidad",
+      "order": 208,
+      "page": 53
+    },
+    {
+      "slug": "lista-de-candidatos-al-directorio-de-la-socecol-2018-2020",
+      "order": 209,
+      "page": 53
+    },
+    {
+      "slug": "reunion-anual-socecol-2018-plenaristas-invitados",
+      "order": 210,
+      "page": 53
+    },
+    {
+      "slug": "asamblea-general-de-socios",
+      "order": 211,
+      "page": 54
+    },
+    {
+      "slug": "xxv-reunion-de-la-sociedad-de-ecologia-de-chile-cuarta-circular",
+      "order": 212,
+      "page": 54
+    },
+    {
+      "slug": "elecciones-directorio-socecol-2018-2020",
+      "order": 213,
+      "page": 54
+    },
+    {
+      "slug": "conferencia-towards-a-spatial-theory-of-biodiversity",
+      "order": 214,
+      "page": 54
+    },
+    {
+      "slug": "charla-sobre-ecofisiologia-y-monitoreo-de-bosques",
+      "order": 215,
+      "page": 55
+    },
+    {
+      "slug": "sobre-congreso-socecol-2018",
+      "order": 216,
+      "page": 55
+    },
+    {
+      "slug": "xxv-reunion-de-la-sociedad-de-ecologia-de-chile-tercera-circular",
+      "order": 217,
+      "page": 55
+    },
+    {
+      "slug": "xxv-reunion-anual-socecol-2018-segunda-circular-se-amplia-plazo-para-enviar-simposios",
+      "order": 218,
+      "page": 55
+    },
+    {
+      "slug": "documental-chileno-es-premiado-en-el-festival-internacional-oenovideo",
+      "order": 219,
+      "page": 56
+    },
+    {
+      "slug": "destacado-ecologo-chileno-se-incorpora-la-academia-nacional-ciencias-los-estados-unidos",
+      "order": 220,
+      "page": 56
+    },
+    {
+      "slug": "circular-n-1-xxv-reunion-anual-sociedad-ecologia-chile-club-la-union-valdivia-26-27-28-noviembre-2018",
+      "order": 221,
+      "page": 56
+    },
+    {
+      "slug": "balance-primera-reunion-red-chilena-polinizacion",
+      "order": 222,
+      "page": 56
+    },
+    {
+      "slug": "segunda-marcha-por-la-ciencia-y-el-conocimiento",
+      "order": 223,
+      "page": 57
+    },
+    {
+      "slug": "askxxi-programa-une-arte-ciencia-tecnologia",
+      "order": 224,
+      "page": 57
+    },
+    {
+      "slug": "crisis-la-biodiversidad-sudamerica",
+      "order": 225,
+      "page": 57
+    },
+    {
+      "slug": "reunion-red-chilena-polinizacion",
+      "order": 226,
+      "page": 57
+    },
+    {
+      "slug": "destacada-participacion-la-dra-olga-barbosa-la-septima-version-del-congreso-del-futuro",
+      "order": 227,
+      "page": 58
+    },
+    {
+      "slug": "balance-xxiv-reunion-anual-socecol",
+      "order": 228,
+      "page": 58
+    },
+    {
+      "slug": "dr-javier-simonetti-nombrado-miembro-la-academia-ciencias-chile",
+      "order": 229,
+      "page": 58
+    },
+    {
+      "slug": "evaluacion-del-conocimiento-ambiental-chile",
+      "order": 230,
+      "page": 58
+    },
+    {
+      "slug": "ley-biodiversidad-areas-protegidas-ya",
+      "order": 231,
+      "page": 59
+    },
+    {
+      "slug": "modelo-armar-compatibles-crecimiento-economico-cuidado-del-medio-ambiente",
+      "order": 232,
+      "page": 59
+    },
+    {
+      "slug": "bioingenieria-aporte-a-las-dificultades-ambientales",
+      "order": 233,
+      "page": 59
+    },
+    {
+      "slug": "ecology-and-diversity-of-marine-microorganisms",
+      "order": 234,
+      "page": 60
+    },
+    {
+      "slug": "academia-formacion-ambiental-adriana-hoffmann",
+      "order": 235,
+      "page": 60
+    },
+    {
+      "slug": "simposio-movimiento-migracion-ungulados-escenario-cambio-climatico",
+      "order": 236,
+      "page": 60
+    },
+    {
+      "slug": "vinas-sustentables-chile",
+      "order": 237,
+      "page": 60
+    },
+    {
+      "slug": "seis-pilares-desarrollo-forestal-sostenible",
+      "order": 238,
+      "page": 61
+    },
+    {
+      "slug": "workshop-estudio-la-dispersion-explotacion-recursos-troficos-enemigos-naturales-campo",
+      "order": 239,
+      "page": 61
+    },
+    {
+      "slug": "conferencia-braquiopodos-mundo-moderno-dra-liz-harper",
+      "order": 240,
+      "page": 61
+    },
+    {
+      "slug": "area-marina-protegida-seno-almirantazgo",
+      "order": 241,
+      "page": 61
+    },
+    {
+      "slug": "socecol-la-regulacion-la-actividad-apicola-chile",
+      "order": 242,
+      "page": 62
+    },
+    {
+      "slug": "una-chinita-nos-invade",
+      "order": 243,
+      "page": 62
+    },
+    {
+      "slug": "curso-morfometria-geometrica",
+      "order": 244,
+      "page": 62
+    },
+    {
+      "slug": "la-polemica-siembra-oceanica",
+      "order": 245,
+      "page": 62
+    },
+    {
+      "slug": "cursos-ilustracion-cientifica",
+      "order": 246,
+      "page": 63
+    },
+    {
+      "slug": "primer-comunicado-reunion-anual-socecol",
+      "order": 247,
+      "page": 63
+    },
+    {
+      "slug": "exitosa-reunion-la-red-chilena-polinizacion",
+      "order": 248,
+      "page": 63
+    },
+    {
+      "slug": "comunicado-n1-r-anual-conjunta-2017",
+      "order": 249,
+      "page": 64
+    },
+    {
+      "slug": "convocatorias-locales-marcha-internacional-la-ciencia",
+      "order": 250,
+      "page": 64
+    },
+    {
+      "slug": "reunion-estudios-polinizadores",
+      "order": 251,
+      "page": 64
+    },
+    {
+      "slug": "efectos-la-urbanizacion-sequia-los-anfibios-chilenos",
+      "order": 252,
+      "page": 65
+    },
+    {
+      "slug": "marcha-mundial-la-ciencia",
+      "order": 253,
+      "page": 65
+    },
+    {
+      "slug": "revisa-algunas-opiniones-socios-dado-los-medios-comunicacion-respecto-los-incendios-ocurridos-chile-plan-restauracion-seguir",
+      "order": 254,
+      "page": 65
+    },
+    {
+      "slug": "reflexiones-despues-los-grandes-incendios-del-verano-2017",
+      "order": 255,
+      "page": 66
+    },
+    {
+      "slug": "seminarios-facultad-medicina-veterinaria-la-universidad-chile",
+      "order": 256,
+      "page": 66
+    },
+    {
+      "slug": "declaracion-la-socecol-incendios-forestales",
+      "order": 257,
+      "page": 66
+    },
+    {
+      "slug": "se-busca-asistente-redes-sociales-la-socecol",
+      "order": 258,
+      "page": 67
+    },
+    {
+      "slug": "workshop-internacional-mycorrihizal-symbiosis-in-southern-cone-of-south-america",
+      "order": 259,
+      "page": 67
+    },
+    {
+      "slug": "curso-comunicacion-la-ciencia-on-the-shores-of-science-theory-and-practice-of-science-communication-dictado-las-dras-fernanda-oyarzun-nelida-pohl",
+      "order": 260,
+      "page": 67
+    },
+    {
+      "slug": "invitacion-participar-del-taller-seminario-ciencia-ciudadana-la-biodiversidad",
+      "order": 261,
+      "page": 67
+    },
+    {
+      "slug": "la-pesadilla-darwin-revisa-la-participacion-audrey-grez-ramiro-bustamante",
+      "order": 262,
+      "page": 68
+    },
+    {
+      "slug": "exitosa-realizacion-la-vi-reunion-binacional-ecologia",
+      "order": 263,
+      "page": 68
+    },
+    {
+      "slug": "resultados-elecciones-socecol-2016",
+      "order": 264,
+      "page": 68
+    },
+    {
+      "slug": "ideal-comparte-informacion-algunas-actividades-realizarse-octubre-diciembre",
+      "order": 265,
+      "page": 68
+    },
+    {
+      "slug": "centro-investigacion-dinamica-ecosistemas-marinos-altas-latitudes",
+      "order": 266,
+      "page": 69
+    },
+    {
+      "slug": "participa-del-workshop-changing-forest-modeling-remote-sensing-synthesis",
+      "order": 267,
+      "page": 69
+    },
+    {
+      "slug": "ciencia-cambio-climatico-vino-sustentabilidad",
+      "order": 268,
+      "page": 69
+    },
+    {
+      "slug": "te-invitamos-revisar-curso-internacional-verano-actualizaciones-ecologia-fisiologia-genomica-evolucion-las-aves-del-15-al-22-enero",
+      "order": 269,
+      "page": 69
+    },
+    {
+      "slug": "elecciones-socecol-2016",
+      "order": 270,
+      "page": 70
+    },
+    {
+      "slug": "reunion-binacional-ecologia-2016",
+      "order": 271,
+      "page": 70
+    },
+    {
+      "slug": "audrey-grez-recibira-premio-trayectoria-aportes-la-ecologia",
+      "order": 272,
+      "page": 70
+    },
+    {
+      "slug": "segunda-circular-vi-congreso-binacional-ecologia",
+      "order": 273,
+      "page": 70
+    },
+    {
+      "slug": "barbara-saavedra-destaca-uno-los-miembros-mas-admirados-ong",
+      "order": 274,
+      "page": 71
+    },
+    {
+      "slug": "carta-del-vicepresidente-los-socios",
+      "order": 275,
+      "page": 71
+    },
+    {
+      "slug": "proyecto-ley-crea-servicio-biodiversidad-parques-nacionales-2014",
+      "order": 276,
+      "page": 71
+    },
+    {
+      "slug": "premio-patricio-sanchez",
+      "order": 277,
+      "page": 71
+    },
+    {
+      "slug": "hagase-socio",
+      "order": 278,
+      "page": 72
+    },
+    {
+      "slug": "noticias",
+      "order": 279,
+      "page": 72
+    },
+    {
+      "slug": "carta-aclaratoria-bernabe-santelices-tras-salida-conicyt",
+      "order": 280,
+      "page": 72
+    },
+    {
+      "slug": "carta-olga-barbosa-candidata-vicepresidenta-socecol",
+      "order": 281,
+      "page": 72
+    },
+    {
+      "slug": "proyecto-ley-crea-servicio-biodiversidad-parques-nacionales-2011",
+      "order": 282,
+      "page": 73
+    },
+    {
+      "slug": "barbara-saavedra-socecol-wcs-destaca-como-uno-de-los-miembros-mas-admirados-en-ong",
+      "order": 283,
+      "page": 73
+    },
+    {
+      "slug": "segunda-circular-vi-congreso-binacional-de-ecologia",
+      "order": 284,
+      "page": 73
+    },
+    {
+      "slug": "carta-aclaratoria-de-bernabe-santelices-tras-su-salida-de-conicyt",
+      "order": 285,
+      "page": 73
+    },
+    {
+      "slug": "movilizaciones-de-los-cientificos-chile",
+      "order": 286,
+      "page": 74
+    },
+    {
+      "slug": "primera-circular-congreso-binacional-de-ecologia",
+      "order": 287,
+      "page": 74
+    },
+    {
+      "slug": "carta-nuestros-gobiernos-han-elegido-la-ignorancia",
+      "order": 288,
+      "page": 74
+    },
+    {
+      "slug": "biodiversidad-y-desarrollo-en-la-mirada-de-barbara-saavedra",
+      "order": 289,
+      "page": 74
+    },
+    {
+      "slug": "tercera-circular-xxii-reunion-socecol",
+      "order": 290,
+      "page": 75
+    },
+    {
+      "slug": "visita-el-sitio-oficia-de-la-xxii-reunion-socecol",
+      "order": 291,
+      "page": 75
+    },
+    {
+      "slug": "1396-2",
+      "order": 292,
+      "page": 75
+    },
+    {
+      "slug": "exitosa-realizacion-del-seminario-lista-roja-de-ecosistemas",
+      "order": 293,
+      "page": 75
+    },
+    {
+      "slug": "seminario-lista-roja-de-ecosistemas",
+      "order": 294,
+      "page": 76
+    },
+    {
+      "slug": "marca-tu-calendario-reunion-socecol-2015",
+      "order": 295,
+      "page": 76
+    },
+    {
+      "slug": "southern-conection-congress-2016",
+      "order": 296,
+      "page": 76
+    },
+    {
+      "slug": "premio-al-mejor-trabajo-xxi-reunion-socecol",
+      "order": 297,
+      "page": 76
+    },
+    {
+      "slug": "resultados-de-la-votacion-para-el-nuevo-directorio-de-la-sociedad-de-ecologia-de-chile-periodo-2015-2016",
+      "order": 298,
+      "page": 77
+    },
+    {
+      "slug": "resumen-xxi-reunion-sociedad-de-ecologia",
+      "order": 299,
+      "page": 77
+    },
+    {
+      "slug": "elecciones-socecol-2014",
+      "order": 300,
+      "page": 77
+    },
+    {
+      "slug": "rebajas-en-costo-de-inscripcion-para-el-evolutionary-biology-workshop",
+      "order": 301,
+      "page": 77
+    },
+    {
+      "slug": "activa-participacion-de-socecol-en-proxima-reunion-anual-conjunta",
+      "order": 302,
+      "page": 78
+    },
+    {
+      "slug": "se-extiende-el-plazo-para-el-envio-de-resumenes-xxi-reunion-socecol",
+      "order": 303,
+      "page": 78
+    },
+    {
+      "slug": "xxi-reunion-soc-ecologia-y-lvii-reunion-soc-biologia-segundo-llamado",
+      "order": 304,
+      "page": 78
+    },
+    {
+      "slug": "xxi-reunion-anual-de-la-sociedad-de-ecologia-de-chile",
+      "order": 305,
+      "page": 78
+    },
+    {
+      "slug": "xiii-conferencia-medecos",
+      "order": 306,
+      "page": 79
+    },
+    {
+      "slug": "diplomado-en-sistemas-de-informacion-geografica",
+      "order": 307,
+      "page": 79
+    },
+    {
+      "slug": "conferencia-internacional-conservation-ecology-of-shorebirds",
+      "order": 308,
+      "page": 79
+    },
+    {
+      "slug": "curso-de-socio-ecologia-en-usuahia",
+      "order": 309,
+      "page": 79
+    },
+    {
+      "slug": "curso-ciencia-ciudadana-en-ecologia",
+      "order": 310,
+      "page": 80
+    },
+    {
+      "slug": "first-conference-of-natural-resources-and-development",
+      "order": 311,
+      "page": 80
+    },
+    {
+      "slug": "escuela-iberoamericana-en-cambio-global",
+      "order": 312,
+      "page": 80
+    },
+    {
+      "slug": "lanzamiento-libro-ecologia-y-biodiversidad",
+      "order": 313,
+      "page": 80
+    },
+    {
+      "slug": "nota-sobre-la-xix-reunion-de-la-socecol",
+      "order": 314,
+      "page": 81
+    },
+    {
+      "slug": "debilidades-y-desafios-de-la-institucionalidad-cientifica-en-chile",
+      "order": 315,
+      "page": 81
+    },
+    {
+      "slug": "curso-metodos-cuantitativos-en-biologia",
+      "order": 316,
+      "page": 81
+    },
+    {
+      "slug": "integrando-diversas-disciplinas-de-la-ciencia-en-el-desarrollo-sustentable",
+      "order": 317,
+      "page": 81
+    },
+    {
+      "slug": "dr-bernardo-broitman-elegido-vicepresidente-de-la-la-socecol",
+      "order": 318,
+      "page": 82
+    },
+    {
+      "slug": "postulacion-al-programa-lideres-en-conservacion",
+      "order": 319,
+      "page": 82
+    },
+    {
+      "slug": "postulacion-al-premio-cientifico-joven-mas-destacado",
+      "order": 320,
+      "page": 82
+    },
+    {
+      "slug": "areas-marinas-protegidas-y-participacion-ciudadana",
+      "order": 321,
+      "page": 82
+    },
+    {
+      "slug": "pasantias-de-verano-en-la-universidad-de-auckland",
+      "order": 322,
+      "page": 83
+    },
+    {
+      "slug": "juan-carlos-castilla-recibe-premio-por-su-aporte-en-la-conservacion-de-la-biodiversidad",
+      "order": 323,
+      "page": 83
+    },
+    {
+      "slug": "782-2",
+      "order": 324,
+      "page": 83
+    },
+    {
+      "slug": "becas-para-estudiantes-de-postgrado-en-argentina",
+      "order": 325,
+      "page": 83
+    },
+    {
+      "slug": "lanzamiento-libro-carnivoros-de-chile",
+      "order": 326,
+      "page": 84
+    },
+    {
+      "slug": "oferta-laboral-inia-intihuasi",
+      "order": 327,
+      "page": 84
+    },
+    {
+      "slug": "curso-topicos-de-la-ecologia-evolutiva-del-comportamiento",
+      "order": 328,
+      "page": 84
+    },
+    {
+      "slug": "becas-de-asistencia-reunion-socecol",
+      "order": 329,
+      "page": 84
+    },
+    {
+      "slug": "servicios-ecosistemicos-y-bienestar-humano-juan-carlos-castilla",
+      "order": 330,
+      "page": 85
+    },
+    {
+      "slug": "entrevista-a-inge-kotze",
+      "order": 331,
+      "page": 85
+    },
+    {
+      "slug": "miembros-de-la-socecol-hacen-noticia-en-la-tercera",
+      "order": 332,
+      "page": 85
+    },
+    {
+      "slug": "xix-anual-socecol-6-y-9-de-octubre",
+      "order": 333,
+      "page": 85
+    },
+    {
+      "slug": "catedra-en-ciencias-ecologicas-sostentabilidad-y-desarrollo",
+      "order": 334,
+      "page": 86
+    },
+    {
+      "slug": "concurso-wwf-chile-para-cargo-de-director-en-conservacion",
+      "order": 335,
+      "page": 86
+    },
+    {
+      "slug": "segunda-circular-xix-reunion-anual-socecol",
+      "order": 336,
+      "page": 86
+    },
+    {
+      "slug": "becas-para-investigacion-de-la-wcs",
+      "order": 337,
+      "page": 86
+    },
+    {
+      "slug": "seminario-restauracion-de-bosques-lecciones-y-desafios-en-un-mundo-cambiante",
+      "order": 338,
+      "page": 87
+    },
+    {
+      "slug": "becas-conicyt-carta-al-director-del-dr-jorge-babul",
+      "order": 339,
+      "page": 87
+    },
+    {
+      "slug": "propuestas-de-confereniuas-yo-simposios-reunion-anual-socecol",
+      "order": 340,
+      "page": 87
+    },
+    {
+      "slug": "concurso-cargo-academico-udec",
+      "order": 341,
+      "page": 87
+    },
+    {
+      "slug": "concurso-para-cargo-de-tecnico",
+      "order": 342,
+      "page": 88
+    },
+    {
+      "slug": "marca-tu-calendario-reunion-sociedad-de-ecologia-2012",
+      "order": 343,
+      "page": 88
+    },
+    {
+      "slug": "publicacion-del-libro-flora-andina-de-santiago",
+      "order": 344,
+      "page": 88
+    },
+    {
+      "slug": "concurso-de-becas-para-estudios-de-postgrado-en-australia",
+      "order": 345,
+      "page": 88
+    },
+    {
+      "slug": "cargo-en-island-conservation",
+      "order": 346,
+      "page": 89
+    },
+    {
+      "slug": "fallecimiento-del-dr-rodrigo-scheihing",
+      "order": 347,
+      "page": 89
+    },
+    {
+      "slug": "curso-de-aves-y-mamiferos-marinos",
+      "order": 348,
+      "page": 89
+    },
+    {
+      "slug": "cargo-en-la-universidad-de-north-texas",
+      "order": 349,
+      "page": 89
+    },
+    {
+      "slug": "investigacion-en-ciencia-y-tecnologia-carta-al-director-de-el-mercurio",
+      "order": 350,
+      "page": 90
+    },
+    {
+      "slug": "convocatoria-curso-de-recoleccion-de-semillas-en-zonas-semiaridas",
+      "order": 351,
+      "page": 90
+    },
+    {
+      "slug": "concurso-para-cargos-academicos",
+      "order": 352,
+      "page": 90
+    },
+    {
+      "slug": "presupuesto-2012-para-la-ciencia",
+      "order": 353,
+      "page": 90
+    },
+    {
+      "slug": "xviii-reunion-anual-socecol",
+      "order": 354,
+      "page": 91
+    },
+    {
+      "slug": "destacan-catedra-en-ciencias-ecologicas-conservacion-y-desarrollo",
+      "order": 355,
+      "page": 91
+    },
+    {
+      "slug": "socecol-ya-cuenta-con-200-socios-2",
+      "order": 356,
+      "page": 91
+    },
+    {
+      "slug": "congreso-sobre-servicios-ecosistemicos",
+      "order": 357,
+      "page": 91
+    },
+    {
+      "slug": "lanzamiento-primera-catedra-magistral-en-ciencias-ecologicas-conservacion-y-desarrollo",
+      "order": 358,
+      "page": 92
+    },
+    {
+      "slug": "j-c-castilla-recibe-premio-ramon-margalef-2011",
+      "order": 359,
+      "page": 92
+    },
+    {
+      "slug": "concurso-academico",
+      "order": 360,
+      "page": 92
+    },
+    {
+      "slug": "revision-a-proyecto-de-ley",
+      "order": 361,
+      "page": 92
+    },
+    {
+      "slug": "reunion-anual",
+      "order": 362,
+      "page": 93
+    },
+    {
+      "slug": "cargo-postdoctoral",
+      "order": 363,
+      "page": 93
+    },
+    {
+      "slug": "assistant-or-associate-professor",
+      "order": 364,
+      "page": 93
+    },
+    {
+      "slug": "oferta-laboral-en-consultora-gac",
+      "order": 365,
+      "page": 93
+    },
+    {
+      "slug": "beca-karukinka-2011",
+      "order": 366,
+      "page": 94
+    },
+    {
+      "slug": "cargos-depto-ecologia-puc",
+      "order": 367,
+      "page": 94
+    },
+    {
+      "slug": "socecol-participa-en-la-discusion-de-la-ley-sbap",
+      "order": 368,
+      "page": 94
+    },
+    {
+      "slug": "segunda-escuela-latinoamericana-de-evolucion",
+      "order": 369,
+      "page": 94
+    },
+    {
+      "slug": "x-congreso-chileno-de-ornitologia",
+      "order": 370,
+      "page": 95
+    },
+    {
+      "slug": "cargo-postdoc",
+      "order": 371,
+      "page": 95
+    },
+    {
+      "slug": "6-2",
+      "order": 372,
+      "page": 95
+    },
+    {
+      "slug": "5-2",
+      "order": 373,
+      "page": 95
+    },
+    {
+      "slug": "4-2",
+      "order": 374,
+      "page": 96
+    },
+    {
+      "slug": "3-2",
+      "order": 375,
+      "page": 96
+    },
+    {
+      "slug": "2-2",
+      "order": 376,
+      "page": 96
+    },
+    {
+      "slug": "imagen-1",
+      "order": 377,
+      "page": 96
+    },
+    {
+      "slug": "slider",
+      "order": 378,
+      "page": 97
+    },
+    {
+      "slug": "ciclo-de-conferencias-2",
+      "order": 379,
+      "page": 97
+    },
+    {
+      "slug": "homenaje-premios-nacionales",
+      "order": 380,
+      "page": 97
+    }
+  ]
+}

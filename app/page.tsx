@@ -10,7 +10,6 @@ import {
   Users,
   Waves,
 } from "lucide-react";
-import { PdfExplorer } from "@/components/pdf-explorer";
 import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
 import { SocecolLogo } from "@/components/socecol-logo";
@@ -23,7 +22,6 @@ import {
   ROUTES,
   SITE,
 } from "@/lib/content";
-import { getPdfDocuments, getSitemapStats } from "@/lib/data";
 
 export const metadata: Metadata = {
   title: SITE.name,
@@ -46,9 +44,6 @@ const LINEA_ICONS = [
 ] as const;
 
 export default function HomePage() {
-  const documents = getPdfDocuments();
-  const stats = getSitemapStats();
-
   return (
     <>
       <SiteHeader />
@@ -72,16 +67,16 @@ export default function HomePage() {
 
           <div className="relative z-10 mx-auto grid max-w-6xl gap-12 px-6 py-20 lg:grid-cols-2 lg:items-center lg:py-28">
             <div className="space-y-8">
-              <div className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/10 px-4 py-1.5 text-sm backdrop-blur-sm">
+              <div className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-4 py-1.5 text-sm text-slate-100 backdrop-blur-sm">
                 <Leaf className="h-4 w-4 text-socecol-gold" />
                 Ciencia ecológica desde 1978
               </div>
 
               <div className="space-y-4">
-                <h1 className="font-serif text-4xl font-semibold leading-tight tracking-tight sm:text-5xl lg:text-6xl">
+                <h1 className="font-serif text-4xl font-semibold leading-tight tracking-tight text-white sm:text-5xl lg:text-6xl">
                   Sociedad de Ecología de Chile
                 </h1>
-                <p className="max-w-xl text-lg leading-relaxed text-white/85">
+                <p className="max-w-xl text-lg leading-relaxed text-slate-100">
                   {misionVision.mision}
                 </p>
               </div>
@@ -92,41 +87,33 @@ export default function HomePage() {
                   size="lg"
                   className="bg-white text-socecol-forest hover:bg-socecol-cream"
                 >
-                  <a href="#documentos">
+                  <Link href={ROUTES.documentos}>
                     Ver documentos
                     <ArrowRight className="h-4 w-4" />
-                  </a>
+                  </Link>
                 </Button>
                 <Button
                   asChild
                   size="lg"
                   variant="outline"
-                  className="border-white/30 bg-transparent text-white hover:bg-white/10"
+                  className="border-white/40 bg-transparent text-white hover:bg-white/15 hover:text-white"
                 >
-                  <a href="#nosotros">Conocer la sociedad</a>
+                  <Link href={ROUTES.nosotros}>Conocer la sociedad</Link>
                 </Button>
               </div>
 
-              <dl className="grid grid-cols-3 gap-4 border-t border-white/15 pt-8">
+              <dl className="grid grid-cols-2 gap-4 border-t border-white/20 pt-8">
                 <div>
-                  <dt className="text-xs uppercase tracking-wide text-white/60">
+                  <dt className="text-xs uppercase tracking-wide text-slate-200">
                     Socios
                   </dt>
-                  <dd className="mt-1 text-2xl font-semibold">+200</dd>
+                  <dd className="mt-1 text-2xl font-semibold text-white">+200</dd>
                 </div>
                 <div>
-                  <dt className="text-xs uppercase tracking-wide text-white/60">
-                    Documentos PDF
-                  </dt>
-                  <dd className="mt-1 text-2xl font-semibold">
-                    {stats.localPdfs}
-                  </dd>
-                </div>
-                <div>
-                  <dt className="text-xs uppercase tracking-wide text-white/60">
+                  <dt className="text-xs uppercase tracking-wide text-slate-200">
                     Desde
                   </dt>
-                  <dd className="mt-1 text-2xl font-semibold">1978</dd>
+                  <dd className="mt-1 text-2xl font-semibold text-white">1978</dd>
                 </div>
               </dl>
             </div>
@@ -141,7 +128,7 @@ export default function HomePage() {
                     priority
                   />
                 </div>
-                <ul className="space-y-4 text-sm text-white/90">
+                <ul className="space-y-4 text-sm text-slate-100">
                   <li className="flex items-start gap-3">
                     <Users className="mt-0.5 h-4 w-4 shrink-0 text-socecol-gold" />
                     Más de 200 socios ecólogos del ámbito académico, público y
@@ -162,7 +149,10 @@ export default function HomePage() {
           </div>
         </section>
 
-        <section id="nosotros" className="mx-auto max-w-6xl px-6 py-20 lg:py-28">
+        <section
+          id="nosotros"
+          className="scroll-mt-24 mx-auto max-w-6xl px-6 py-20 lg:py-28"
+        >
           <div className="grid gap-12 lg:grid-cols-2 lg:items-start">
             <div className="space-y-6">
               <p className="text-sm font-semibold uppercase tracking-widest text-socecol-earth">
@@ -182,7 +172,7 @@ export default function HomePage() {
                 />
               </div>
 
-              <div className="space-y-4 text-base leading-relaxed text-socecol-moss">
+              <div className="space-y-4 text-base leading-relaxed text-justify text-socecol-moss">
                 {historia.paragraphs.map((paragraph) => (
                   <p key={paragraph.slice(0, 40)}>{paragraph}</p>
                 ))}
@@ -206,7 +196,7 @@ export default function HomePage() {
                 <h3 className="mb-3 font-semibold text-socecol-forest">
                   Misión
                 </h3>
-                <p className="text-sm leading-relaxed text-socecol-moss">
+                <p className="text-sm leading-relaxed text-justify text-socecol-moss">
                   {misionVision.mision}
                 </p>
               </article>
@@ -215,7 +205,7 @@ export default function HomePage() {
                 <h3 className="mb-3 font-semibold text-socecol-forest">
                   Visión
                 </h3>
-                <p className="text-sm leading-relaxed text-socecol-moss">
+                <p className="text-sm leading-relaxed text-justify text-socecol-moss">
                   {misionVision.vision}
                 </p>
               </article>
@@ -224,16 +214,23 @@ export default function HomePage() {
                 <h3 className="mb-3 font-semibold text-socecol-forest">
                   Metas futuras
                 </h3>
-                <p className="text-sm leading-relaxed text-socecol-moss">
-                  {misionVision.metasFuturas}
+                <p className="mb-3 text-sm leading-relaxed text-justify text-socecol-moss">
+                  {misionVision.metasFuturas.intro}
                 </p>
+                <ol className="list-[lower-alpha] space-y-2 pl-5 text-sm leading-relaxed text-justify text-socecol-moss marker:font-semibold marker:text-socecol-forest">
+                  {misionVision.metasFuturas.items.map((item) => (
+                    <li key={item} className="pl-1">
+                      {item}
+                    </li>
+                  ))}
+                </ol>
               </article>
 
               <article className="rounded-xl border border-socecol-sage/20 bg-socecol-sand/60 p-6 shadow-soft">
                 <h3 className="mb-3 font-semibold text-socecol-forest">
                   Directiva vigente ({directiva.periodo})
                 </h3>
-                <p className="mb-4 text-sm text-socecol-moss">
+                <p className="mb-4 text-sm leading-relaxed text-justify text-socecol-moss">
                   {directiva.intro}
                 </p>
                 <ul className="space-y-2 text-sm text-socecol-forest">
@@ -252,7 +249,7 @@ export default function HomePage() {
                 <h3 className="mb-3 font-semibold text-socecol-forest">
                   Financiamiento
                 </h3>
-                <ol className="list-decimal space-y-1 pl-5 text-sm leading-relaxed text-socecol-moss">
+                <ol className="list-decimal space-y-1 pl-5 text-sm leading-relaxed text-justify text-socecol-moss">
                   {misionVision.financiamiento.map((item) => (
                     <li key={item}>{item}</li>
                   ))}
@@ -264,7 +261,7 @@ export default function HomePage() {
 
         <section
           id="investigacion"
-          className="border-y border-socecol-sage/15 bg-white py-20 lg:py-28"
+          className="scroll-mt-24 border-y border-socecol-sage/15 bg-white py-20 lg:py-28"
         >
           <div className="mx-auto max-w-6xl px-6">
             <div className="mb-12 max-w-3xl">
@@ -306,29 +303,6 @@ export default function HomePage() {
           </div>
         </section>
 
-        <section
-          id="documentos"
-          className="border-b border-socecol-sage/15 bg-socecol-sand/50 py-20 lg:py-28"
-        >
-          <div className="mx-auto max-w-6xl px-6">
-            <div className="mb-12 max-w-2xl">
-              <p className="text-sm font-semibold uppercase tracking-widest text-socecol-earth">
-                Archivo digital
-              </p>
-              <h2 className="mt-3 font-serif text-3xl font-semibold text-socecol-forest sm:text-4xl">
-                Explorador de documentos PDF
-              </h2>
-              <p className="mt-4 text-base leading-relaxed text-socecol-moss">
-                Consulta actas de reuniones, materiales de congresos y
-                documentos estatutarios extraídos del sitio institucional. Los
-                datos provienen del inventario auditado ({stats.pdfUrls} URLs
-                PDF en el sitemap).
-              </p>
-            </div>
-
-            <PdfExplorer documents={documents} />
-          </div>
-        </section>
       </main>
 
       <SiteFooter />

@@ -1,0 +1,20 @@
+{
+  "name": "socecol-content-audit",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Pipeline de extracción y auditoría de contenido del sitio socecol.cl",
+  "scripts": {
+    "crawl": "node scripts/crawl-socecol.mjs --depth=5",
+    "parse": "node scripts/parse-html.mjs",
+    "parse-local": "node scripts/parse-local-html.mjs",
+    "assets": "node scripts/download-assets.mjs",
+    "pdfs": "node scripts/download-pdfs-socecol.mjs"
+  },
+  "dependencies": {
+    "cheerio": "^1.0.0"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

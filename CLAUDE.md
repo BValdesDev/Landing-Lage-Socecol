@@ -171,4 +171,43 @@ node download-pdfs-socecol.mjs       # PDFs → pdf socecol/
 
 ---
 
-_Última actualización: 2026-06-10 — descarga de 51 PDFs públicos en `pdf socecol/` (+ inventario `pdf-inventory.json`)._
+## 8. Sesión 2026-06-30 — Reconstrucción del feed de Noticias
+
+**Problema:** la sección Noticias (`/noticias`) llegaba sólo a 24 páginas y, tras el "punto de
+quiebre" (ago-2021: *Limpieza del tinderbox* / *Declaración especies exóticas*), el JSON listaba
+páginas estáticas del menú (Contacto, Directiva, Acta de reuniones…) como si fueran noticias.
+
+**Diagnóstico:** el archivo (117 entradas) = 91 noticias reales + 26 páginas institucionales que
+se colaron desde el **sidebar** del crawl. La cifra de "78 páginas" del cliente corresponde a la
+categoría **`/category/informacion/`** del sitio origen (hoy 97 págs / ~381 posts), **no** a
+`/category/noticias/` (sólo 23 págs / 89 posts). Las categorías se solapan.
+
+**Decisión (cliente):** el feed de Noticias = categoría `informacion`; limpieza por lista blanca
+conservando el `raw-html`.
+
+**Hecho:**
+- `scripts/sync-news.mjs` (nuevo): recorre `/category/<cat>/` (auto-descubre última página vía
+  `.isobrick h2.title a`, que excluye el menú), descarga faltantes (resumible, rate-limit 1200 ms,
+  UA identificado) y escribe `data/news-order.json` (lista blanca ordenada por el feed del sitio).
+  Descargados **298/298** posts faltantes, 0 fallidos.
+- `scripts/parse-local-html.mjs`: ahora filtra a la lista blanca, ordena por el orden del sitio,
+  y descarta páginas institucionales (`INSTITUTIONAL_SLUGS`) y ruido de adjuntos 2011
+  (`NOISE_TITLE_RE`: títulos "3", "Home", "slider", "imagen 1").
+- Resultado: `data/socecol-articles-archive.json` = **372 noticias limpias (2011–2026)** →
+  **75 páginas** (paginación dinámica, 5/pág). `tsc --noEmit` OK; `next build` OK (381 páginas).
+
+**Comandos:**
+```bash
+cd socecol-content-audit/scripts
+node sync-news.mjs --dry-run     # diagnóstico (qué falta)
+node sync-news.mjs               # descarga faltantes + news-order.json
+node parse-local-html.mjs        # reconstruye el archivo filtrado/ordenado
+```
+
+**Pendiente opcional:** dedupe de `carta-aclaratoria-bernabe-santelices…` (el sitio origen lista 2
+versiones); re-ejecutar `sync-news.mjs` periódicamente para capturar posts nuevos.
+
+---
+
+_Última actualización: 2026-06-30 — feed de Noticias reconstruido: 372 artículos limpios (2011–2026),
+75 páginas; nuevo `sync-news.mjs` + filtros en `parse-local-html.mjs`. Antes: 2026-06-10, 51 PDFs._

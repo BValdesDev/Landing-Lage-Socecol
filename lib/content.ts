@@ -10,8 +10,17 @@ export const ROUTES = {
   directiva: "/directiva",
   nosotros: "/#nosotros",
   investigacion: "/#investigacion",
-  documentos: "/#documentos",
-  contacto: "/#contacto",
+  documentos: "/documentos",
+  noticias: "/noticias",
+  contacto: "/contacto",
+} as const;
+
+/** Copy de la subpágina del explorador de documentos. */
+export const documentosPage = {
+  eyebrow: "Archivo digital",
+  title: "Explorador de documentos PDF",
+  intro:
+    "Consulta actas de reuniones, materiales de congresos y documentos estatutarios extraídos del sitio institucional. Los datos provienen del inventario auditado del sitio.",
 } as const;
 
 export const historia = {
@@ -60,8 +69,15 @@ export const misionVision = {
     "Promover y estimular el desarrollo de las ciencias ecológicas en Chile, a través de investigaciones teóricas y experimentales, y en otras actividades que beneficien distintos intereses públicos, tales como protección del medio ambiente y educación.",
   vision:
     "Posicionar a SOCECOL en Chile y Latinoamérica, representando la voz corporativa de los ecólogos chilenos y promocionando activamente el desarrollo de las ciencias ecológicas de calidad e integradas tanto a nivel nacional como internacional.",
-  metasFuturas:
-    "SOCECOL, en conjunto con aliados estratégicos nacionales e internacionales, tanto públicos como privados espera: a) establecer vínculos de cooperación con el mundo público y privado nacional, generando espacios de discusión de temas de interés común; b) fomentar la integración regional, a través de la realización de Reuniones de Ecología Tri-nacionales: Chile, Argentina y Brasil; c) fomentar el conocimiento de la disciplina a través de la difusión e integración de actividades societarias al resto de la sociedad civil.",
+  metasFuturas: {
+    intro:
+      "SOCECOL, en conjunto con aliados estratégicos nacionales e internacionales, tanto públicos como privados espera:",
+    items: [
+      "establecer vínculos de cooperación con el mundo público y privado nacional, generando espacios de discusión de temas de interés común;",
+      "fomentar la integración regional, a través de la realización de Reuniones de Ecología Tri-nacionales: Chile, Argentina y Brasil;",
+      "fomentar el conocimiento de la disciplina a través de la difusión e integración de actividades societarias al resto de la sociedad civil.",
+    ],
+  },
   financiamiento: [
     "Cuotas societarias",
     "Donaciones de la Fundación Otero-Vizcarrondo, gestionados por la Fundación Neruda",
@@ -73,6 +89,12 @@ export const misionVision = {
 export const contacto = {
   email: "secretariasocecol@gmail.com",
   emailLegacy: "contacto@socecol.cl",
+} as const;
+
+/** Canales oficiales de comunicación en redes sociales. */
+export const socialLinks = {
+  facebook: "https://web.facebook.com/p/SOCECOL-100068973891169/",
+  x: "https://x.com/socecol",
 } as const;
 
 export type DirectivaTier = "principal" | "consejo" | "director";
